@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Diamond Decimals - Math Themed</title>
+
+<!-- Reveal.js CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/theme/white.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Math symbol background */
+.reveal {
+    background: repeating-linear-gradient(
+        45deg,
+        #f0f4c3 0px,
+        #f0f4c3 20px,
+        #e1f5fe 20px,
+        #e1f5fe 40px
+    );
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80"><text x="0" y="20" font-size="18" fill="rgba(0,0,0,0.05)">× + ÷ ∑ ♦</text></svg>');
+}
+
+/* Center slides */
+.reveal section {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Arrows at bottom corners */
+.reveal .controls {
+    width: 100%;
+    bottom: 20px !important;
+}
+.reveal .navigate-left { left: 20px !important; }
+.reveal .navigate-right { right: 20px !important; }
+
+/* Slide text */
+.slide-container {
+    text-align: center;
+    max-width: 900px;
+}
+
+/* Headings */
+h1 { font-size: 60px; color: #1565C0; }
+h2 { font-size: 38px; color: #2e7d32; }
+p { font-size: 22px; line-height: 1.6; margin: 12px 0; }
+
+/* Diamond style */
+.diamond {
+    position: relative;
+    width: 280px;
+    height: 280px;
+    margin: 25px auto;
+}
+
+.box {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.6s ease;
+}
+
+/* Diamond positions colors & animation */
+.top { top: 0; left: 100px; background:#90caf9; animation: pop 0.6s forwards 0.3s; }
+.left { top: 100px; left: 0; background:#a5d6a7; animation: pop 0.6s forwards 0.6s; }
+.right { top: 100px; right: 0; background:#ffcc80; animation: pop 0.6s forwards 0.9s; }
+.bottom { bottom: 0; left: 100px; background:#f48fb1; animation: pop 0.6s forwards 1.2s; }
+
+/* Cards */
+.card {
+    background: rgba(255,255,255,0.9);
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.fade1 { animation: fadeUp 0.8s forwards 0.5s; }
+.fade2 { animation: fadeUp 0.8s forwards 1s; }
+.fade3 { animation: fadeUp 0.8s forwards 1.5s; }
+
+@keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pop {
+    to { opacity: 1; transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+<div class="reveal">
+<div class="slides">
+
+<!-- TITLE -->
+<section>
+<div class="slide-container">
+<h1 class="fade1">💎 Diamond Decimals</h1>
+<p class="fade2">Visualize numbers, decimals, and their relationships with ease.</p>
+</div>
+</section>
+
+<!-- WHAT ARE DIAMOND DECIMALS -->
+<section>
+<div class="slide-container">
+<h2 class="fade1">💎 What Are Diamond Decimals?</h2>
+<div class="card fade2">
+<p>Diamond decimals are mathematical puzzles using a diamond-shaped diagram to represent numbers. Left and right values are the main numbers, top shows the product, and bottom shows the sum.</p>
+</div>
+<div class="card fade3">
+<p>This structure helps students visualize connections and develop accuracy when working with decimals.</p>
+</div>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+<div class="slide-container">
+<h2 class="fade1">🔢 How Diamond Problems Work</h2>
+<div class="card fade2">
+<p>Simple problems provide left and right numbers for students to calculate sum and product.</p>
+</div>
+<div class="card fade3">
+<p>Advanced problems give only the sum and product, requiring students to find the missing numbers logically.</p>
+</div>
+</div>
+</section>
+
+<!-- ALGEBRA CONNECTION -->
+<section>
+<div class="slide-container">
+<h2 class="fade1">🧠 Connection to Algebra</h2>
+<div class="card fade2">
+<p>Diamond decimals relate to factoring in algebra. Finding numbers that multiply to one value and add to another is the same principle used in x² + bx + c.</p>
+</div>
+<div class="card fade3">
+<p>Practicing these builds confidence and prepares students for higher-level math.</p>
+</div>
+</div>
+</section>
+
+<!-- USEFULNESS -->
+<section>
+<div class="slide-container">
+<h2 class="fade1">🚀 Why Diamond Decimals Are Useful</h2>
+<div class="card fade2">
+<p>They improve mental math, logical thinking, and pattern recognition. Visual structure makes learning interactive and engaging.</p>
+</div>
+<div class="card fade3">
+<p>Students gain speed, accuracy, and a foundation for algebra.</p>
+</div>
+</div>
+</section>
+
+<!-- DIAMOND VISUAL -->
+<section>
+<div class="slide-container">
+<h2 class="fade1">🔷 Diamond Structure</h2>
+<div class="diamond">
+<div class="box top">×</div>
+<div class="box left">A</div>
+<div class="box right">B</div>
+<div class="box bottom">+</div>
+</div>
+<p class="fade2">Top shows multiplication; bottom shows addition.</p>
+</div>
+</section>
+
+<!-- EXAMPLE -->
+<section>
+<div class="slide-container">
+<h2 class="fade1">✏ Example</h2>
+<div class="diamond">
+<div class="box top">0.6</div>
+<div class="box left">1.2</div>
+<div class="box right">0.5</div>
+<div class="box bottom">1.7</div>
+</div>
+<p class="fade2">1.2 × 0.5 = 0.6; 1.2 + 0.5 = 1.7</p>
+</div>
+</section>
+
+<!-- FINAL CHALLENGE -->
+<section>
+<div class="slide-container">
+<h2 class="fade1">🔥 Final Challenge</h2>
+<div class="diamond">
+<div class="box top">?</div>
+<div class="box left">3.4</div>
+<div class="box right">1.5</div>
+<div class="box bottom">?</div>
+</div>
+<p class="fade2">Find the product and sum!</p>
+</div>
+</section>
+
+<!-- THANK YOU -->
+<section>
+<div class="slide-container">
+<h1 class="fade1">🙏 Thank You!</h1>
+<p class="fade2">Keep practicing diamond decimals to master decimals and algebra.</p>
+</div>
+</section>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.js"></script>
+<script>
+Reveal.initialize({
+    slideNumber: true,
+    autoAnimate: true,
+    transition: "slide"
+});
+</script>
+
+</body>
+</html>
